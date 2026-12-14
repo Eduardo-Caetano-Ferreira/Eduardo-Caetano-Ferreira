@@ -33,7 +33,7 @@ Também integro IA **dentro** dos produtos, por exemplo na extração automátic
 | Projeto | O que é | Stack |
 |---|---|---|
 | [**ServiceDeskAtualizado**](https://github.com/Eduardo-Caetano-Ferreira/ServiceDeskAtualizado) | Gerador de O.S. com mapa de bairros, técnicos por região e integração com extensão | React 19 · Vite · Express · Firebase · Tailwind · Leaflet · IA |
-| [**AppCs (MoodLink)**](https://github.com/Eduardo-Caetano-Ferreira/AppCs) | PWA para casais compartilharem humor, mensagens e desenhos em tempo real, com widgets nativos | React · TypeScript · Supabase · Capacitor · Zustand |
+| [**ilhapessoal (Island)**](https://github.com/Eduardo-Caetano-Ferreira/ilhapessoal) | App para Windows com uma "ilha" no topo da tela e abas: painel do PC, tarefas, agenda, Spotify com letras, Discord e WhatsApp. Adaptado do projeto open source Coucou (MIT) | Rust · Node.js · Windows · Claude Code |
 | [**almoussou**](https://github.com/Eduardo-Caetano-Ferreira/almoussou) | Timer de pausa do almoço com alarme e notificação na tela de bloqueio, com APK gerado por CI | React · TypeScript · PWA · Capacitor · GitHub Actions |
 | [**WikiTecc**](https://github.com/Eduardo-Caetano-Ferreira/WikiTecc) | Wiki interna com login e editor de conteúdo | PHP · MySQL |
 | [**CausasSemAcesso**](https://github.com/Eduardo-Caetano-Ferreira/CausasSemAcesso) | Simulador online de roteador e ONU para treinamento | TypeScript |
