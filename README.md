@@ -55,7 +55,7 @@ Eu defino o problema e a arquitetura, e a IA acelera a implementação. Commits 
 | 🟢 [**ServiceDeskAtualizado**](https://github.com/Eduardo-Caetano-Ferreira/ServiceDeskAtualizado) | Gerador de O.S. com mapa de bairros, técnicos por região e integração com extensão | `React 19` `Vite` `Express` `Firebase` `Leaflet` `IA` |
 | 🟢 [**ilhapessoal (Island)**](https://github.com/Eduardo-Caetano-Ferreira/ilhapessoal) | App para Windows com uma "ilha" no topo da tela e abas: painel do PC, tarefas, agenda, Spotify com letras, Discord e WhatsApp. Adaptado do projeto open source [Coucou](https://github.com/Louis-CFM/coucou) (MIT) | `Rust` `Node.js` `Windows` `Claude Code` |
 | 🟢 [**almoussou**](https://github.com/Eduardo-Caetano-Ferreira/almoussou) | Timer de pausa do almoço com alarme e notificação na tela de bloqueio, com APK gerado por CI | `React` `TypeScript` `PWA` `Capacitor` `GitHub Actions` |
-| 🟢 [**WikiTecc**](https://github.com/Eduardo-Caetano-Ferreira/WikiTecc) | Wiki interna com login e editor de conteúdo | `PHP` `MySQL` |
+| 🟢 [**HumorCasal (MoodLink)**](https://github.com/Eduardo-Caetano-Ferreira/HumorCasal) | App Android para casais compartilharem humor, recados, desenhos e agenda, com foco na tela de bloqueio (notificação e widgets) e sincronização em tempo real | `Kotlin` `Jetpack Compose` `Supabase` `Realtime` `Edge Functions` |
 | 🟢 [**CausasSemAcesso**](https://github.com/Eduardo-Caetano-Ferreira/CausasSemAcesso) | Simulador online de roteador e ONU para treinamento | `TypeScript` |
 | 🟢 [**ExtensionChat**](https://github.com/Eduardo-Caetano-Ferreira/ExtensionChat) | Extensão Chrome de chat global sem necessidade de login | `JavaScript` `Chrome Extension` |
 
@@ -65,7 +65,7 @@ Eu defino o problema e a arquitetura, e a IA acelera a implementação. Commits 
 {
   "frontend": ["React", "TypeScript", "JavaScript", "Vite", "Tailwind"],
   "backend": ["Node.js", "Express", "PHP", "Supabase", "Firebase"],
-  "mobile_desktop": ["Capacitor", "PWA", "Android", "Swift", "Rust"],
+  "mobile_desktop": ["Kotlin", "Jetpack Compose", "Capacitor", "PWA", "Android", "Rust"],
   "ia": ["Claude", "Gemini", "LLMs integrados em produtos"],
   "deploy": ["Vercel", "GitHub Actions"]
 }
@@ -81,7 +81,7 @@ Eu defino o problema e a arquitetura, e a IA acelera a implementação. Commits 
 ![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00ff41)
 ![PHP](https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=00ff41)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=00ff41)
-![Swift](https://img.shields.io/badge/Swift-000000?style=for-the-badge&logo=swift&logoColor=00ff41)
+![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=for-the-badge&logo=kotlin&logoColor=00ff41)
 ![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=00ff41)
 ![Firebase](https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=00ff41)
 ![Capacitor](https://img.shields.io/badge/Capacitor-000000?style=for-the-badge&logo=capacitor&logoColor=00ff41)
